@@ -28,12 +28,74 @@
         /// </summary>
         private void InitializeComponent()
         {
-            components = new System.ComponentModel.Container();
+            label1 = new Label();
+            label2 = new Label();
+            lblCpuName = new Label();
+            lblGpuName = new Label();
+            SuspendLayout();
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.Location = new Point(12, 21);
+            label1.Name = "label1";
+            label1.Size = new Size(60, 30);
+            label1.TabIndex = 0;
+            label1.Text = "CPU:";
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.Location = new Point(12, 65);
+            label2.Name = "label2";
+            label2.Size = new Size(62, 30);
+            label2.TabIndex = 1;
+            label2.Text = "GPU:";
+            // 
+            // lblCpuName
+            // 
+            lblCpuName.AutoSize = true;
+            lblCpuName.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblCpuName.Location = new Point(78, 28);
+            lblCpuName.Name = "lblCpuName";
+            lblCpuName.Size = new Size(62, 21);
+            lblCpuName.TabIndex = 2;
+            lblCpuName.Text = "<CPU>";
+            // 
+            // lblGpuName
+            // 
+            lblGpuName.AutoSize = true;
+            lblGpuName.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblGpuName.Location = new Point(80, 74);
+            lblGpuName.Name = "lblGpuName";
+            lblGpuName.Size = new Size(63, 21);
+            lblGpuName.TabIndex = 3;
+            lblGpuName.Text = "<GPU>";
+            // 
+            // Main
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
-            Text = "Form1";
+            ClientSize = new Size(775, 429);
+            Controls.Add(lblGpuName);
+            Controls.Add(lblCpuName);
+            Controls.Add(label2);
+            Controls.Add(label1);
+            Name = "Main";
+            Text = "PC Watt Sense";
+            FormClosing += Main_FormClosing;
+            Load += Main_Load;
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+
+        private Label label1;
+        private Label label2;
+        private Label lblCpuName;
+        private Label lblGpuName;
     }
 }
